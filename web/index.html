@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class Brain</title>
+<style>
+:root{--bg:#16110D;--card:#221B15;--line:#3A2F25;--cream:#FFF3DC;--mute:#B9AC98;--orange:#FF9A2E}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:28px 22px 140px}
+h1{font-size:30px;margin:0;letter-spacing:.5px}h1 b{color:var(--orange)}
+.sub{color:var(--mute);margin:4px 0 18px;font-size:14px}
+.files{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.file{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 11px;font-size:13px}
+.file span{color:var(--mute)}
+.msg{margin:16px 0;display:flex}.msg.me{justify-content:flex-end}
+.bubble{max-width:86%;padding:12px 15px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.me .bubble{background:var(--orange);color:var(--bg);border:none;font-weight:600}
+.meta{font:12px/1.4 ui-monospace,Menlo,monospace;color:var(--mute);margin-bottom:8px}
+.meta i{color:var(--orange);font-style:normal}
+.src{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.chip{font-size:12.5px;border-left:3px solid var(--orange);padding:4px 9px;background:#1B1510;border-radius:4px;color:var(--mute)}
+.chip b{color:var(--cream);font-weight:600}
+table{border-collapse:collapse;width:100%;margin-top:6px;font-size:14px}td{padding:6px 8px;border-top:1px solid var(--line)}td:first-child{color:var(--orange);white-space:nowrap}
+.bar{position:fixed;left:0;right:0;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:26px 0 22px}
+.bar form{max-width:780px;margin:0 auto;padding:0 22px;display:flex;gap:10px}
+input{flex:1;background:var(--card);color:var(--cream);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:16px;outline:none}
+input:focus{border-color:var(--orange)}button{background:var(--orange);border:0;border-radius:14px;padding:0 20px;font-weight:700;font-size:15px}
+.think{color:var(--mute);font-size:14px}.think::after{content:'';animation:d 1.2s infinite}
+@keyframes d{0%{content:''}33%{content:'.'}66%{content:'..'}100%{content:'...'}}
+.demo{font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 6px;margin-left:8px;vertical-align:middle}
+</style></head><body>
+<div class="wrap">
+  <h1>Class <b>Brain</b> <span class="demo" id="demo" style="display:none">demo class data</span></h1>
+  <div class="sub" id="sub">Ask anything about your class. Answers come only from your files.</div>
+  <div class="files" id="files"></div>
+  <div id="chat"></div>
+</div>
+<div class="bar"><form id="f"><input id="q" placeholder="Kal ka assignment kya tha?" autocomplete="off"><button>Ask</button></form></div>
+<script>
+const $=s=>document.querySelector(s), esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+fetch('/files').then(r=>r.json()).then(d=>{
+  $('#sub').textContent=`${d.total} pieces from your files · today ${d.today}`; if(d.demo) $('#demo').style.display='inline';
+  $('#files').innerHTML=d.files.map(f=>`<div class="file">${esc(f.name)} <span>· ${f.chunks}</span></div>`).join('');
+});
+function add(html,me){const m=document.createElement('div');m.className='msg'+(me?' me':'');m.innerHTML=`<div class="bubble">${html}</div>`;$('#chat').append(m);m.scrollIntoView({behavior:'smooth'});return m}
+async function ask(q){
+  add(esc(q),true); const w=add('<span class="think">searching your notes</span>');
+  const r=await (await fetch('/ask?q='+encodeURIComponent(q))).json();
+  let h;
+  if(r.route==='table'){
+    h=`<div class="meta">route: <i>assignment table</i> · ${r.total} tasks · ${r.pending.length} pending</div>`+
+      `<b>${r.pending.length} assignments pending:</b><table>`+r.pending.map(t=>`<tr><td>${t.due}</td><td>${esc(t.subject)}: ${esc(t.task)}</td></tr>`).join('')+`</table>`;
+  } else {
+    h=`<div class="meta">search: <i>${esc(r.query)}</i>${r.filter?` · date filter <i>${r.filter}</i>`:''} · hybrid · top-${r.hits.length}</div>`+
+      `<div>${esc(r.answer).replace(/\[(\d)\]/g,'<b style="color:#FF9A2E">[$1]</b>')}</div>`+
+      `<div class="src">`+r.hits.map((x,i)=>`<div class="chip"><b>[${i+1}] ${esc(x.source)}</b><br>${esc(x.text.slice(0,140))}</div>`).join('')+`</div>`;
+  }
+  w.querySelector('.bubble').innerHTML=h; w.scrollIntoView({behavior:'smooth'});
+}
+$('#f').onsubmit=e=>{e.preventDefault();const q=$('#q').value.trim();if(q){$('#q').value='';ask(q)}};
+window.ask=ask;
+</script></body></html>

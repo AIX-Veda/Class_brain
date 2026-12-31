@@ -1,0 +1,28 @@
+SPPU · Third Year Artificial Intelligence and Data Science (2019 Course), with effect from 2022-23 · Semester V
+Courses: 310241 Database Management Systems · 317521 Computer Networks · 310252 Web Technology · 310253 Artificial Intelligence · 317522 Elective I · 317523 Software Laboratory I · 317524 CN Laboratory · 317525 Elective I Laboratory · 317526 Seminar and Technical Communication
+
+310241 DBMS units
+I Introduction to DBMS and ER Model: purpose and applications, data models, database languages, ER design (entities, keys, constraints), ER/EER diagrams to tables.
+II SQL and PL/SQL: data types, operators, DDL/DML/DCL/TCL, queries, joins, subqueries, views, indexes, aggregates, stored procedures, functions, cursors, triggers, roles.
+III Relational Database Design: relational model, Codd's rules, integrity constraints, functional dependencies, normalization up to BCNF.
+IV Database Transaction Management: ACID, schedules, serializability, lock and timestamp based concurrency control, deadlock handling, recovery (shadow paging, log based, checkpoints).
+V NoSQL Databases: distributed databases, CAP theorem, NoSQL types, BASE vs ACID, MongoDB CRUD, indexing, aggregation, MapReduce, replication, sharding.
+VI Advances in Databases: active, deductive, main-memory, semantic databases, JSON/XML, object-relational, spatial data.
+
+317521 Computer Networks units
+I Fundamentals: devices, topologies, LAN/MAN/WAN, media, OSI and TCP/IP models, addressing.
+II Physical Layer: transmission, impairments, multiplexing, spread spectrum, switching, line coding.
+III Network Layer: IPv4/IPv6, NAT, subnetting, CIDR, ARP/RARP/ICMP/IGMP, RIP, OSPF, BGP, MPLS, MANET routing.
+IV Transport Layer: process-to-process delivery, socket programming, flow and congestion control, TCP/UDP/SCTP/RTP, QoS.
+V Application Layer: client-server, P2P, DNS, HTTP, email, FTP, Telnet, DHCP, SNMP.
+VI Medium Access Control: ALOHA, CSMA variants, IEEE 802.3, 802.11/15/16.
+
+317523 Software Laboratory I
+Group A (DBMS, any five of 1-6, 7 compulsory): 1 DDL with constraints + at least 10 DML queries · 2 at least 10 queries with joins, subqueries, views · 3 MongoDB CRUD · 4 PL/SQL block with exception handling (library fine) · 5 export/import between tables and CSV/XLSX/TXT · 6 parameterized cursor to merge two tables · 7 front end connected to MySQL/Oracle with add, delete, edit.
+Group B (AI, any five of 1-6, 7 compulsory): 1 DFS and BFS · 2 A* for a game · 3 alpha-beta search · 4 n-queens or graph coloring with branch and bound and backtracking · 5 greedy algorithm (Prim, Kruskal, Dijkstra, job scheduling) · 6 customer chatbot · 7 mini project expert system.
+Group C: DBMS mini project in groups of 2-3.
+
+317524 CN Laboratory
+Group A (any four): 1 topologies in packet tracer · 2 wired LAN, cables, ping, Wireshark · 3 WAN wired + wireless · 4 three routers with RIP/OSPF/BGP · 5 subnetting program · 6 link state or distance vector program.
+Group B (any six): 7 TCP and UDP client-server sockets · 8 TCP greeting + file transfer · 9 UDP file transfer · 10 Wireshark TCP/HTTP filters · 11 HTTP/HTTPS/FTP performance · 12 SSL in Wireshark · 13 S/MIME + POP3 · 14 IPsec in Wireshark.
+Group C (compulsory): 15 DHCP server · 16 DNS lookup both ways.

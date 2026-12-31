@@ -1,0 +1,35 @@
+01/12/26, 9:02 am - Prof. Kulkarni (DBMS): Good morning. Unit IV transactions starts today. Slides will be shared on this group.
+01/12/26, 9:40 am - Rohan: ok sir
+01/12/26, 6:15 pm - Prof. Kulkarni (DBMS): <Media omitted> DBMS_Unit4_Transactions.pptx
+02/12/26, 10:05 am - Prof. Deshpande (CN): CN lab: next week Assignment 7, TCP and UDP client-server socket programs. Bring your laptops.
+02/12/26, 10:11 am - Sneha: Ma'am python allowed or only C?
+02/12/26, 10:13 am - Prof. Deshpande (CN): Any language. Python is fine.
+03/12/26, 8:47 pm - Aditya: koi DBMS ka unit 3 notes bhej do yaar 🙏
+03/12/26, 8:52 pm - Sneha: <Media omitted>
+04/12/26, 11:30 am - Prof. Kulkarni (DBMS): SL-I Group A Assignment 2: write at least 10 SQL queries using joins, subqueries and views on the college database. Submit the printout by 12 Dec.
+05/12/26, 7:20 pm - Rohan: bhai 12 ko kya hai?
+05/12/26, 7:21 pm - Aditya: SQL assignment 2 submission
+06/12/26, 4:00 pm - Prof. Joshi (AI): SL-I Group B Assignment 2: implement A* search for the 8-puzzle problem. Submit code + output screenshots by 15 Dec.
+08/12/26, 9:10 am - Prof. Kulkarni (DBMS): Important: ACID properties are asked every year in the end-sem. Prepare it with an example.
+08/12/26, 9:12 am - Sneha: noted sir
+09/12/26, 5:45 pm - Prof. Deshpande (CN): <Media omitted> CN_Unit4_Transport_Layer.pptx
+10/12/26, 10:30 am - Prof. Deshpande (CN): CN Lab Assignment 7 (TCP and UDP sockets) submission on 18 Dec in lab. Write-up + code + output.
+11/12/26, 9:15 pm - Aditya: 😂😂 <Media omitted>
+12/12/26, 1:05 pm - Prof. Kulkarni (DBMS): Assignment 2 printouts collected. Those who missed, submit by Monday with a late mark.
+14/12/26, 9:00 am - Seminar Coordinator: Seminar topic finalisation: send your topic and guide name in the form by 20 Dec.
+15/12/26, 6:40 pm - Rohan: A* kisne kiya? output aa nahi raha 8 puzzle ka
+15/12/26, 6:55 pm - Sneha: heuristic Manhattan distance use kar
+16/12/26, 10:00 am - Prof. Joshi (AI): SL-I Group B Assignment 5: greedy algorithm, implement Dijkstra's shortest path. Submit by 23 Dec.
+17/12/26, 3:20 pm - Prof. Kulkarni (DBMS): Mini project (Group C): form groups of 2-3 and share the problem statement by 22 Dec.
+18/12/26, 1:30 pm - Prof. Deshpande (CN): Assignment 7 checked. Next: CN Lab Assignment 15, install and configure a DHCP server. Submit by 30 Dec.
+19/12/26, 8:00 pm - Aditya: DHCP ke liye packet tracer chalega na?
+19/12/26, 8:04 pm - Prof. Deshpande (CN): Yes, Cisco Packet Tracer is fine.
+20/12/26, 11:11 am - Prof. Kulkarni (DBMS): SL-I Group A Assignment 4: PL/SQL block with exception handling for library fine calculation. Submit by 28 Dec.
+21/12/26, 9:30 am - Prof. Joshi (AI): Reminder: Dijkstra assignment due 23 Dec.
+22/12/26, 4:10 pm - Prof. Kulkarni (DBMS): Precedence graph numericals will come in the end-sem. Practice the 3 from the slides.
+23/12/26, 10:20 am - Prof. Joshi (AI): Dijkstra deadline extended to 26 Dec because of the hackathon.
+24/12/26, 7:45 pm - Rohan: Merry Christmas everyone 🎄
+26/12/26, 9:05 am - Prof. Kulkarni (DBMS): SL-I Group A Assignment 3: MongoDB CRUD operations on a student collection. Submit by 2 Jan.
+26/12/26, 9:20 am - Prof. Deshpande (CN): CN Lab Assignment 16: DNS lookup program, both IP to URL and URL to IP. Submit by 4 Jan.
+26/12/26, 6:30 pm - Sneha: bhai aaj 2 assignment ek saath 😭
+27/12/26, 8:15 am - Prof. Kulkarni (DBMS): PL/SQL assignment 4 deadline moved to 31 Dec.

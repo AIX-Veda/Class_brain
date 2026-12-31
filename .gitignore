@@ -1,0 +1,8 @@
+.env
+store/
+store_demo/
+my_notes/*
+!my_notes/README.txt
+__pycache__/
+*.pyc
+.venv/

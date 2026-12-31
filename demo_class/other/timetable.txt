@@ -1,0 +1,7 @@
+TE AI&DS Div A · timetable (demo)
+Mon: 9-10 DBMS · 10-11 CN · 11:15-1:15 SL-I lab (batch A1)
+Tue: 9-10 AI · 10-11 WT · 11:15-1:15 CN lab (batch A1)
+Wed: 9-10 DBMS · 10-11 Elective I · 2-3 Seminar
+Thu: 9-10 CN · 10-11 AI · 11:15-1:15 Elective lab
+Fri: 9-10 WT · 10-11 DBMS · 2-4 mini project
+End-sem exams start 8 Jan 2027 (demo date).
